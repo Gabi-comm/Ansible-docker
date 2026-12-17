@@ -76,4 +76,9 @@ confirm: pass
 ### Click Reboot
 ![vm](img/m.png)
 ---
+### Run it again
+```
+localhost login: root
+Password: pass
+```
 ![vm](img/n.png)
