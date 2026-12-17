@@ -71,6 +71,9 @@ confirm: pass
 / Allow root SSH login with password
 ```
 ![vm](img/k.png)
+### Wait for the Installation
 ![vm](img/l.png)
+### Click Reboot
 ![vm](img/m.png)
+---
 ![vm](img/n.png)
